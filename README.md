@@ -1,2 +1,3 @@
 # Ivan-Kochegin-s-TKD-Homework
 Here are all the code pieces created as a home assignments for 'Text, Code, Design' course at ITMO
+The topics included are: Block Diagrams (блок-схемы), Corrected Block Diagrams (исправленные блок-схемы), Variables (переменные), Corrected Variables (исправленные переменные), Conditional Statements (условные операторы), Loops (циклы), Lists, Dictionaries, and Tuples (списки, словари и кортежи), Corrected Conditional Statements (исправленные условные операторы), Functions and Subprograms (функции и подпрограммы), Classes (классы), File Handling (работа с файлами), Graphical User Interface (Tkinter) (графический интерфейс Tkinter), Databases (SQLite) (базы данных SQLite), Data Loading (загрузка данных).
